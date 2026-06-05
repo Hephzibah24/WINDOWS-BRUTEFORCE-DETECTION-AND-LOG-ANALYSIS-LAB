@@ -102,5 +102,34 @@ However, after executing the Hydra brute-force attack, expected failed authentic
 
 # Findings and Challenges
 
+### Findings
 
+- Successful network communication was established between Kali Linux and the Windows Server environment.
+- Nmap reconnaissance identified **port 445 (SMB)** as an exposed service.
+- Service version detection and operating system fingerprinting were successfully performed.
+- SMB authentication attempts using invalid credentials generated observable Windows security logs.
+- Wireshark successfully captured network traffic related to SMB communication.
+- Hydra successfully simulated a controlled brute-force attack against the SMB service.
+
+### Challenges
+
+- Failed authentication logs generated during the Hydra brute-force attack were not consistently visible in Windows Event Viewer.
+- Additional investigation is required to determine whether logging policies, SMB behavior, or Hydra authentication methods affected event generation.
+  
 # Skills Demonstrated
+
+Through this lab, I demonstrated the following technical skills:
+
+- Network Reconnaissance using Nmap
+  
+- Service Enumeration
+  
+- SMB Authentication Testing
+  
+- Windows Event Log Analysis
+  
+- Security Log Investigation
+  
+- Wireshark Network Traffic Analysis
+  
+- Brute Force Attack Simulation in a Controlled Lab Environment

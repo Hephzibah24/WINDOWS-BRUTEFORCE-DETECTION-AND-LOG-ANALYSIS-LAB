@@ -90,7 +90,7 @@ I also used Wireshark to capture SMB-related network traffic and observe communi
 
 *Figure 4.1: Wireshark traffic filtering focused on SMB communication over port 445.*
 
-![Filtered Traffic](screenshots/packet_filtering_using_ports_443,80,53and22.png)
+![Filtered Traffic](screenshots/packet_filtering_using_ports_443_80_53_22.png)
 
 *Figure 4.2: Packet filtering based on common network service ports for traffic observation.*
 
